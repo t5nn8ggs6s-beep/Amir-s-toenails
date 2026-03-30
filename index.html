@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AMIR STORE</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #000;
+    color: #fff;
+    overflow-x: hidden;
+}
+
+/* LOADER */
+.loader {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background: #000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 9999;
+    flex-direction: column;
+}
+
+.loader-text {
+    font-size: 28px;
+    letter-spacing: 5px;
+    animation: blink 1.5s infinite;
+}
+
+.loader-bar {
+    width: 200px;
+    height: 2px;
+    background: #333;
+    margin-top: 20px;
+    overflow: hidden;
+}
+
+.loader-bar span {
+    display: block;
+    height: 100%;
+    width: 0;
+    background: #fff;
+    animation: load 3s linear forwards;
+}
+
+@keyframes load {
+    to { width: 100%; }
+}
+
+@keyframes blink {
+    0%,100% { opacity: 1; }
+    50% { opacity: 0.3; }
+}
+
+/* MAIN */
+.container {
+    max-width: 900px;
+    margin: auto;
+    padding: 40px 20px;
+    opacity: 0;
+    transform: translateY(30px);
+    transition: 1s;
+}
+
+.container.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+h1 {
+    text-align: center;
+    font-size: 40px;
+    letter-spacing: 3px;
+}
+
+h2 {
+    margin-top: 40px;
+    border-bottom: 1px solid #444;
+    padding-bottom: 10px;
+}
+
+p {
+    line-height: 1.6;
+    color: #ccc;
+}
+
+.important {
+    margin-top: 30px;
+    padding: 20px;
+    border: 1px solid #fff;
+    background: #111;
+}
+</style>
+</head>
+
+<body>
+
+<div class="loader">
+    <div class="loader-text">AMIR STORE</div>
+    <div class="loader-bar"><span></span></div>
+</div>
+
+<div class="container" id="content">
+    <h1>AMIR STORE (накрутка)</h1>
+
+    <h2>ПОЛЬЗОВАТЕЛЬСКОЕ СОГЛАШЕНИЕ</h2>
+
+    <p>Настоящее пользовательское соглашение (далее — «Соглашение») регулирует отношения между исполнителем услуг по накрутке, предоставляемых под брендом «накрутка от Амира» (далее — «Исполнитель»), и любым физическим или юридическим лицом (далее — «Покупатель»), которое приобретает услуги.</p>
+
+    <p>Исполнитель, в лице создателя Амира, предоставляет услуги по увеличению активности в социальных сетях и мессенджерах, включая, но не ограничиваясь: TikTok, Instagram, а также другими популярными платформами и сервисами обмена сообщениями и контента. Услуги могут включать накрутку лайков, подписчиков, просмотров, репостов и других видов активности.</p>
+
+    <p>Покупатель соглашается с тем, что все услуги носят цифровой характер и предоставляются «как есть». Исполнитель не гарантирует постоянство, стабильность или сохранность полученных показателей, так как алгоритмы платформ могут изменяться, а также возможны внешние факторы, не зависящие от Исполнителя.</p>
+
+    <p>Покупатель подтверждает, что осознаёт возможные риски, связанные с использованием услуг накрутки, включая, но не ограничиваясь: временное снижение активности, удаление показателей, блокировку или ограничения аккаунта со стороны платформ.</p>
+
+    <p>Исполнитель вправе в любой момент изменять условия предоставления услуг, цены, сроки выполнения и другие параметры без предварительного уведомления. Продолжение использования услуг означает полное согласие Покупателя с обновленными условиями.</p>
+
+    <p>Покупатель обязуется предоставить корректные данные (ссылки на аккаунты, публикации и т.д.) и несет полную ответственность за их правильность. В случае ошибки со стороны Покупателя услуга считается оказанной.</p>
+
+    <p>Исполнитель не несет ответственности за любые последствия, возникшие в результате использования услуг, включая, но не ограничиваясь: потерю аккаунта, снижение охватов, санкции со стороны платформ или иные ограничения.</p>
+
+    <p>Все услуги считаются выполненными с момента запуска накрутки. Возврат денежных средств не предусмотрен.</p>
+
+    <div class="important">
+        <strong>ВАЖНО:</strong><br><br>
+        Продавец не несет ответственности за то, что накрутка не удалась после покупки. Вся ответственность полностью ложится на Покупателя.
+    </div>
+</div>
+
+<script>
+window.onload = () => {
+    setTimeout(() => {
+        document.querySelector('.loader').style.display = 'none';
+        document.getElementById('content').classList.add('show');
+    }, 3000);
+};
+</script>
+
+</body>
+</html>
